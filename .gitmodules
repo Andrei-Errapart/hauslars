@@ -1,0 +1,6 @@
+[submodule "espressif-kicad-libraries"]
+	path = espressif-kicad-libraries
+	url = https://github.com/espressif/kicad-libraries.git
+[submodule "jonathanadams-Waveshare-ESP32"]
+	path = jonathanadams-Waveshare-ESP32
+	url = https://github.com/jonathanadams/KiCad-Waveshare-ESP32.git
